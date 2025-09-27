@@ -1,0 +1,59 @@
+# string slicing
+'''name = "seema"
+print(name[1:3]) '''
+
+'''name = "seema"
+print(name[-5: -1])'''
+
+#skip value
+'''name = "1234567"
+print(name[0:7:2])'''
+
+#string function
+
+'''name = "seema"
+print(len(name)'''
+
+'''name = "seema"
+print(name.startswith ("see")) '''
+
+'''name = "seema"
+print(name.capitalize()'''
+
+#replace
+
+'''a = "harry is a good boy"
+print(a.replace("good","bad"))'''
+
+
+#escape sequence character
+'''print("twinkle twinkle \n little \"star\"")'''
+
+#assignment
+
+'''a = input("enter your name:")
+
+print(f"good afternoon {a}")'''
+
+
+
+'''a = input("enter name: ")
+b = int(input("enter date:" ))
+print(f"Dear {a},\n you are selected!\n {b} ")'''
+
+
+ 
+'''letter = Dear <|name|>,
+you are selected!
+<|date|>
+print(letter.replace("<|name|>","mandakini").replace("<|date|>","20 jan 2026"))  '''
+
+
+#double space detector
+'''name = "seema is a good  girl "
+print(name.find("  ")) '''
+
+'''name = "seema is a good  girl"
+print(name.replace("  "," ")) '''
+
+

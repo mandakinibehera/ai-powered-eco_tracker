@@ -1,0 +1,81 @@
+# strings are immutable, new one can form but old string cant be changed
+#list are mutable
+
+s = ["apple","ball",0.15,2,"ice"]
+
+'''print(s[0])
+s[0] = "grapes"
+print(s[0])'''
+
+####list slicing
+
+'''a = ["apple"]
+print(a[0:2])'''
+
+#append in list[]
+'''a = ["apple"]
+a.append("harry")
+print((a))'''
+
+#sort
+'''a = [1,2,4,6,3,7,5]
+a.sort()
+print(a)'''
+#reverse
+
+#insert
+'''a = [1,2,4,6,3,7,5]
+a.insert(2,222)
+print(a)'''
+
+#pop
+'''a = [1,2,4,6,3,7,5]
+value = a.pop(4)
+print(value)'''
+
+#remove
+'''a = [1,2,4,6,3,7,5]
+a.remove(2)
+print(a)'''
+
+###tuples
+
+'''a = (1,)
+print(type(a))'''
+
+#count
+'''a = (1,2,4,4,6,3,7,5)
+b = a.count(4)
+print(b)'''
+
+#index
+'''a = (1,2,4,6,3,7,5)
+b = a.index(6)
+print(b)'''
+
+#assignment
+'''marks = []
+f1 = int(input("enter marks :"))
+marks.append(f1) 
+f2 = int(input("enter marks :"))
+marks.append(f2)
+f3 = int(input("enter marks :"))
+marks.append(f3)
+f4 = int(input("enter marks :"))
+marks.append(f4)
+f5 = int(input("enter marks :"))
+marks.append(f5)
+f6 = int(input("enter marks :"))
+marks.append(f6)
+f7 = int(input("enter marks :"))
+marks.append(f7)
+marks.sort()
+print(marks)'''
+
+'''a = ("mandy",22,"seema")
+a[0] = "meena" '''
+
+#sum
+'''a = [1,2,2,2]
+print(sum(a))'''
+
